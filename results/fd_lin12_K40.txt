@@ -1,0 +1,10 @@
+nohup: ignoring input
+feat12.csv: 87 participants, 12 features, model=lin, K=40
+Traceback (most recent call last):
+  File "/scratch/big/home/leibag/pain_v2/final_detector.py", line 69, in <module>
+    r = np.mean([loso(rand(k), N) for k in range(3)], 0)
+  File "/scratch/big/home/leibag/pain_v2/final_detector.py", line 69, in <listcomp>
+    r = np.mean([loso(rand(k), N) for k in range(3)], 0)
+  File "/scratch/big/home/leibag/pain_v2/final_detector.py", line 59, in loso
+    "p_eda": det.lr.predict_proba(det.kb.transform(Zte))[:, 1]}))
+AttributeError: 'Detector' object has no attribute 'kb'

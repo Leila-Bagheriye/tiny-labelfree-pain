@@ -1,0 +1,7 @@
+nohup: ignoring input
+{'f': 112, 'k': 3, 'lr': 0.001} 0.796 best fold 0.825
+{'f': 112, 'k': 3, 'lr': 0.003} 0.775 best fold 0.836
+{'f': 112, 'k': 7, 'lr': 0.001} 0.807 best fold 0.833
+{'f': 112, 'k': 7, 'lr': 0.003} 0.785 best fold 0.828
+MIXED 10-fold best {'f': 112, 'k': 7, 'lr': 0.001} mean 0.807 best-fold 0.833
+LOSO with mixed-tuned hyperparameters 0.755

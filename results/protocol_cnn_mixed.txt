@@ -1,0 +1,15 @@
+nohup: ignoring input
+{'f': 16, 'k': 3, 'lr': 0.001} 0.784 best fold 0.822
+{'f': 16, 'k': 3, 'lr': 0.003} 0.762 best fold 0.822
+{'f': 16, 'k': 7, 'lr': 0.001} 0.797 best fold 0.822
+{'f': 16, 'k': 7, 'lr': 0.003} 0.795 best fold 0.833
+{'f': 64, 'k': 3, 'lr': 0.001} 0.806 best fold 0.825
+{'f': 64, 'k': 3, 'lr': 0.003} 0.74 best fold 0.83
+{'f': 64, 'k': 7, 'lr': 0.001} 0.807 best fold 0.839
+{'f': 64, 'k': 7, 'lr': 0.003} 0.799 best fold 0.83
+{'f': 128, 'k': 3, 'lr': 0.001} 0.796 best fold 0.833
+{'f': 128, 'k': 3, 'lr': 0.003} 0.786 best fold 0.813
+{'f': 128, 'k': 7, 'lr': 0.001} 0.808 best fold 0.839
+{'f': 128, 'k': 7, 'lr': 0.003} 0.803 best fold 0.83
+MIXED 10-fold best {'f': 128, 'k': 7, 'lr': 0.001} mean 0.808 best-fold 0.839
+LOSO with mixed-tuned hyperparameters 0.803

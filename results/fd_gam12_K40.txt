@@ -1,0 +1,9 @@
+feat12.csv: 87 participants, 12 features, model=gam, K=40
+causal N= 5 | random order acc 0.832 bal 0.832
+causal N=10 | random order acc 0.835 bal 0.835
+causal N=20 | random order acc 0.840 bal 0.840
+causal N=40 | random order acc 0.843 bal 0.843
+class-mix  0% pain -> acc 0.827 bal 0.827
+class-mix 10% pain -> acc 0.822 bal 0.822
+class-mix 25% pain -> acc 0.823 bal 0.823
+class-mix 50% pain -> acc 0.827 bal 0.827
