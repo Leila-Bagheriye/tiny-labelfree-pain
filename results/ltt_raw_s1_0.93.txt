@@ -1,0 +1,6 @@
+probs_feat12time_16hz_raw_gam_K40_N10_s1.csv: 87 participants, 3480 windows, target 0.93
+full-coverage accuracy 0.830 | AURC 0.070
+coverage 0.475 (pain 0.524 / baseline 0.426)
+accuracy on answered windows: pooled 0.941, per participant 0.916
+participants >= target: 61 | coverage < 30%: 28
+Pearson r(coverage, full-coverage accuracy) = 0.69
