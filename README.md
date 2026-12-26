@@ -13,6 +13,6 @@ from their authors.
 | export_onnx.py | feature + detector graphs | Table VII |
 | wearable_attn.py | temporal-attention comparison | Suppl. S1 |
 Reproduce: pip install -r requirements.txt, then
-python final_detector.py --data feat12.csv --model gam --K 40 --N 10
+python3 final_detector.py feat12.csv gam 40
 results/ holds the outputs behind every table; benchmarks/ the ST Edge AI reports.
 License: see LICENSE.
