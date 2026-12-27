@@ -12,6 +12,7 @@ from their authors.
 | selective_ltt.py | Learn-then-Test abstention | Table X, Fig. 7 |
 | export_onnx.py | feature + detector graphs | Table VII |
 | wearable_attn.py | temporal-attention comparison | Suppl. S1 |
+export BIOVID_DIR=/path/to/data
 Reproduce: pip install -r requirements.txt, then
 python3 final_detector.py feat12.csv gam 40
 results/ holds the outputs behind every table; benchmarks/ the ST Edge AI reports.
